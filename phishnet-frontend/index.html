@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PhishNet.AI | URL Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2>PhishNet<span>.AI</span></h2>
+    </nav>
+
+    <!-- Main Section -->
+    <div class="container">
+        <div class="card">
+            <h1>Check URL</h1>
+            <p>
+                Please add the url of a website to verify whether the url is
+                <span class="legit">legitimate</span> or
+                <span class="phish">phishing</span>
+            </p>
+
+            <input type="text" id="urlInput" placeholder="https://www.example.com">
+
+            <div class="buttons">
+                <button onclick="analyzeURL()">ANALYZE URL</button>
+                <button class="secondary">RETURN HOME</button>
+            </div>
+
+            <div id="result"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+url,label
+https://google.com,0
+https://youtube.com,0
+https://amazon.in,0
+http://secure-login-paypal.verify-user.example,1
+http://netflix-payment-verify.session.example,1
+http://bank-update-alert.example,1

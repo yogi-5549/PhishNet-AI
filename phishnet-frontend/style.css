@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(
+        rgba(10, 15, 30, 0.85),
+        rgba(10, 15, 30, 0.85)
+    ),
+    url("bg.jpg") no-repeat center center/cover;
+    color: #fff;
+}
+
+/* Navbar */
+.navbar {
+    padding: 20px 40px;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.navbar h2 {
+    color: #00c6ff;
+    font-weight: 600;
+}
+
+.navbar span {
+    color: #ff4b5c;
+}
+
+/* Center Container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 80px);
+}
+
+/* Card */
+.card {
+    background: rgba(20, 25, 45, 0.9);
+    padding: 40px;
+    width: 480px;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(0, 198, 255, 0.25);
+}
+
+.card h1 {
+    color: #00c6ff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #cfcfcf;
+    margin-bottom: 25px;
+}
+
+.legit {
+    color: #4cd137;
+    font-weight: 600;
+}
+
+.phish {
+    color: #ff4b5c;
+    font-weight: 600;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+button.secondary {
+    background: #2f3640;
+}
+
+/* Result */
+#result {
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 600;
+}
